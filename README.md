@@ -1,2 +1,27 @@
-# java-programming
-CIS 084: Java Programming | San José City College. Coursework organized by week.
+# Java Programming
+
+**CIS 084 · San José City College** · 7 labs and projects
+
+Each project has its own lowercase, hyphenated folder. The index follows the course schedule, so skipped numbers are weeks without a separate repository. These are the coursework snapshots prepared for this portfolio.
+
+## Course index
+
+| Week | Exercise |
+| :---: | --- |
+| 03 | [Git and GitHub Desktop](week-03-lab/) |
+| 04 | [Primitive data types](week-04-lab/) |
+| 05–06 | [References and data structures](week-05-06-birthday-lookup/) |
+| 07 | [Boolean variables](week-07-lab/) |
+| 08 | [Control structures](week-08-lab/) |
+| 09 | [Functions and procedures](week-09-lab/) |
+| 10–13 | [Objects, methods, classes, and inheritance](week-10-13-project-spotify-like-app/) |
+
+## Run a project
+
+Enter the folder with that exercise’s `pom.xml` before building or running it. Each Maven project is independent and retains its original compiler settings. Use a JDK that supports those settings, then run `mvn test`. Run exercises that read local JSON from the same project folder.
+
+The audio projects contain the catalog JSON, but the original repositories did not include the referenced WAV files. Playback needs those files in the project's `src/main/java/com/cis084javaprogramming/wav/` directory.
+
+Generated build output and machine-specific editor settings were left in the originals rather than imported.
+
+The birthday lookup includes fictional sample records.
