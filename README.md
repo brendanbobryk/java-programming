@@ -8,7 +8,6 @@ Each project has its own lowercase, hyphenated folder. The index follows the cou
 
 | Week | Exercise |
 | :---: | --- |
-| 03 | [Git and GitHub Desktop](week-03-lab/) |
 | 04 | [Primitive data types](week-04-lab/) |
 | 05–06 | [References and data structures](week-05-06-birthday-lookup/) |
 | 07 | [Boolean variables](week-07-lab/) |
