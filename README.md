@@ -1,6 +1,6 @@
 # Java Programming
 
-**CIS 084 · San José City College** · 7 labs and projects
+**CIS 084 · San José City College** · 6 labs and projects
 
 Each project has its own lowercase, hyphenated folder. The index follows the course schedule, so skipped numbers are weeks without a separate repository. These are the coursework snapshots prepared for this portfolio.
 
